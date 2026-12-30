@@ -1,6 +1,6 @@
-# Cap
+# Cap mobile
 
-Cap pour téléphone, version 1.2. Consultation et simulation de budget, hors ligne.
+Cap mobile, version 1.3. Consultation et simulation de budget, hors ligne.
 
 L'appli ne contient aucune donnée. Ce qui est importé reste sur le téléphone.
 
